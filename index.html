@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Académico</title>
+    <style>
+        /* Estilos sutiles para mejorar la vista */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            padding: 40px;
+        }
+        .container {
+            background-color: white;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #1a5a33; /* Un verde institucional */
+            margin-bottom: 25px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        input[type="text"], 
+        input[type="password"], 
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box; /* Para que el padding no ensanche el cuadro */
+        }
+        .radio-group {
+            margin: 10px 0;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 6px;
+        }
+        input[type="submit"] {
+            width: 100%;
+            background-color: #1a5a33;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: background 0.3s;
+        }
+        input[type="submit"]:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Formulario de Registro</h2>
+
+    <form action="#" method="POST">
+        <label for="nombre">Ingrese su nombre:</label>
+        <input type="text" placeholder="Escriba su nombre" name="nombre" id="nombre" required>
+
+        <label for="apellido">Ingrese su apellido:</label>
+        <input type="text" placeholder="Escriba su apellido" name="apellido" id="apellido" required>
+
+        <label for="e-mail">Ingrese su e-mail:</label>
+        <input type="text" placeholder="ejemplo@utelvt.edu.ec" name="e-mail" id="e-mail">
+
+        <label for="clave">Contraseña (máx. 8 caracteres):</label>
+        <input type="password" placeholder="********" name="clave" id="clave" maxlength="8">
+
+        <label>Seleccione su género:</label>
+        <div class="radio-group">
+            <input type="radio" name="genero" id="h" value="hombre"> <label style="display:inline; font-weight:normal" for="h">Hombre</label>
+            <input type="radio" name="genero" id="m" value="mujer" style="margin-left:15px"> <label style="display:inline; font-weight:normal" for="m">Mujer</label>
+        </div>
+
+        <label for="pais">Seleccione su País:</label>
+        <select name="pais" id="pais">
+            <option value="Ecuador">Ecuador</option>    
+            <option value="Colombia">Colombia</option>    
+            <option value="Bolivia">Bolivia</option>    
+            <option value="México">México</option>    
+            <option value="España">España</option>    
+            <option value="Venezuela">Venezuela</option>    
+        </select>
+
+        <label for="carrera">Seleccione su Facultad y Carrera:</label>
+        <select name="carrera" id="carrera">
+            <option value="">-- Elija una opción --</option>
+            <optgroup label="FACULTAD DE INGENIERÍAS">
+                <option value="Ingenieria en Tic">Ingeniería en TIC</option>
+                <option value="Ingenieria en Mecanica">Ingeniería Mecánica</option>
+                <option value="Ingenieria Quimica">Ingeniería Química</option>
+                <option value="Ingenieria Electrica">Ingeniería Eléctrica</option>
+            </optgroup>
+            <optgroup label="FACULTAD DE CIENCIAS SOCIALES Y DE SERVICIOS">
+                <option value="Turismo">Turismo</option>
+                <option value="Sociologia">Sociología</option>
+                <option value="Trabajo Social">Trabajo Social</option>
+            </optgroup>
+            <optgroup label="FACULTAD DE CIENCIAS ADMINISTRATIVAS Y ECONÓMICAS">
+                <option value="Administracion de Empresas">Administración de Empresas</option>
+                <option value="Contabilidad y Auditoria">Contabilidad y Auditoría</option>
+                <option value="Comercio">Comercio</option>
+            </optgroup>
+            <optgroup label="FACULTAD DE CIENCIAS AGROPECUARIAS">
+                <option value="Ingeneria Forestal">Ingeniería Forestal</option>
+                <option value="Agronomia">Agronomía</option>
+                <option value="Zootecnia">Zootecnia</option>
+            </optgroup>
+            <optgroup label="FACULTAD DE LA PEDAGOGÍA">
+                <option value="Educación Basica">Educación Básica</option>
+                <option value="Educación Inicial">Educación Inicial</option>
+                <option value="Pedagogia de las Ciencias">Pedagogía de las Ciencias</option>
+                <option value="Experimentales de la Quimica y Biologia">Experimentales de la Química y Biología</option>
+                <option value="Experimentales de las Matematicas y la Fisica">Experimentales de las Matemáticas y la Física</option>
+                <option value="Pedagogia de la Actividad Fisica y Deporte">Pedagogía de la Actividad Física y Deporte</option>
+                <option value="Pedagogia de la Lengua y Literatura">Pedagogía de la Lengua y Literatura</option>
+            </optgroup>
+        </select>
+
+        <input type="submit" value="Enviar datos">
+    </form>
+</div>
+
+</body>
+</html>
